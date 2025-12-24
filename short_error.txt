@@ -1,0 +1,36 @@
+cargo :     Checking a
+g-rg v0.1.0 (C:\Users\
+wataw\workspace\dev\ag
+-rg)
+???? ?:1 ??:1
++ cargo check --messag
+e-format=short 2>&1 | 
+Out-File -Encoding ASC
+II sh ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (    Checki   
+ ng ag...pace\dev\    
+ag-rg):String) []    ,
+ RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+src\matcher.rs:123:62:
+ error[E0599]: no meth
+od named `prefix` foun
+d for struct `ColoredS
+tring` in the current 
+scope
+src\matcher.rs:127:62:
+ error[E0599]: no meth
+od named `suffix` foun
+d for struct `ColoredS
+tring` in the current 
+scope
+error: could not compi
+le `ag-rg` (lib) due t
+o 2 previous errors
